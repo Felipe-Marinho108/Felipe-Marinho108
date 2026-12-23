@@ -19,13 +19,6 @@ Me chamo Felipe Marinho De Araujo, tenho 21 anos e sou de Indaiatuba, SP. Atualm
             src="https://custom-icon-badges.demolab.com/github/followers/Felipe-Marinho108?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
         />
     </a>
-    <a href="https://www.linkedin.com/in/jo%C3%A3o-victor-lima-dos-santos-2809113a9" target="_blank">
-        <img 
-            alt="LinkedIn" 
-            title="Conecte-se comigo no LinkedIn" 
-            src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"
-        />
-    </a>
     <a href="https://www.instagram.com/marinhooow_" target="_blank">
         <img 
             alt="Instagram" 
